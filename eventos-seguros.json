@@ -1,0 +1,25 @@
+{
+ "format": 2,
+ "kdf": {
+  "name": "scrypt",
+  "n": 32768,
+  "r": 8,
+  "p": 1
+ },
+ "salt": "lpMKB09GZeFxt42FimOZiQ==",
+ "public": [
+  {
+   "id": "prueba1",
+   "name": "Prueba1",
+   "mc_version": "1.20.1",
+   "loader": "forge",
+   "date": "sin fecha",
+   "description": "SI VES ESTO FUNCIONAAAA XD",
+   "banner_url": "https://www.dropbox.com/scl/fi/xmmr40b05ul6tgqi6zl7t/betatest1.png?rlkey=w6ifcsbk2q9sus0r02wg85m88&st=ozt69lka&dl=0",
+   "icono": "https://www.dropbox.com/scl/fi/yluds0p8cuff1xxavpzoy/trivia_icono.png?rlkey=mtgfz6h37wr9xez72gaipj09u&st=4uqknfci&dl=0"
+  }
+ ],
+ "events": {
+  "3b3a9784cffe5aa395ec8ef82b89e4d2a64138d40f880f45246ee59bba85bb21": "I0oHSxkYmVLUMNBKf1mAZZsu+F0RYX+UmWOnbggjdyfOf5iCBpSuaqqa/KMgVGLR06/s6weQEA9GM/2OeIHAufGfk+4o0OXGZ2n14quozN1qVTYTIrE2HAJKsPFmTjQV1cCWMGx2BZosveKMJEYcJ0MFSqnl/57NJHKx4CU1nCERkrr4ENgOM91PRhGpTP2WQIyJ3j7x6SJrJIABjARM/ihTeCzLXT9oNme4G9SzIkh3FsaRNW8470nspyFqkVx8GefoRjvDBwsmOikA5CAVgIml9WVoKCvEF8KiJGRj6dYvQ78NWtVRSqTjaF5708+7S/cJfAgIsZSkPUIhEDLoeyfpepTIE76b6JZ3Mm/xFXj50GCBVS0AJYwnGnQtrScGhnQUBbpl1q7TALZN1K7zr0XJeNU3vLU6t+3+QWDCKLYTa4WnretY0pZnE0FsesTlxAYIW4zARpVBjKeaZt/oPpeKAoLC0znWUof2lbuwzyieeyBulutmyyvSDNxCVHk+SVXpNMBopIkt3NjYwUPLwWAAJhN5peI0gVqI9ccn4lrxm+DJuaM8GMAS1NLivuEEpDDqlRf3yNVz7b8MiZXcWW+kHI0OtRZEzxcmkULXzk2VurHNN8JbBe1lWw8/s2EPumUaVj0/3kwGPHPONckf+cYgECyJSQGbPeP6Iw4DWpwkFy0YTJaZUTHO4F5TSC8wHCuvK6Y27NuW+HG9V4OYcNw1DozqvDeH849M3BScdyAapc4r1e9pGK3ZQg4GjgMmhW8yeR3s4LSPLxZEHe3EvO/cYbOfgqREzM6mY/odMc8hy1jkwQ/Z6cSZMOZK8aYog3inVCqs0cIK1cfOVhU0XrFVEMYVLihdsiRK8VpXNK501WPy5X0guOprkyyDjuXygjGAjY+lO1ME8FZKYrNTHzM2lD8zKQcO4UyuSFiBByV5TufXNGJhLsyGByKAUls+DAuh+5aAdKWqYg=="
+ }
+}
